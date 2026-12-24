@@ -1,0 +1,6 @@
+# Projects 1-3 (OpenCV, Python 3.7+)
+opencv-contrib-python
+numpy
+# SURF (project 2) is patented and missing from current OpenCV builds. To run it, use Python 3.7 with:
+#   pip install "opencv-contrib-python==3.4.2.17" "numpy<1.22"
+# Project 4 runs on Google Colab (TensorFlow / Keras are preinstalled there)
