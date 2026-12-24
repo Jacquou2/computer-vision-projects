@@ -1,0 +1,16 @@
+# Datasets (not included, see the READMEs) and generated results
+data/
+!02-panorama-stitching/data/
+02-panorama-stitching/data/*
+!02-panorama-stitching/data/my_photos/
+results/
+# Trained SVMs written by run_bow.py
+03-bag-of-visual-words/svm[1-5]
+# Python / notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.hdf5
+*.keras
+venv/
+.venv/
